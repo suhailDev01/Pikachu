@@ -1,0 +1,108 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:sans-serif;
+}
+
+body{
+  background:#eee;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  width:90%;
+  height:90vh;
+  display:flex;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+/* LEFT */
+.left{
+  width:60%;
+  background:#ffd400;
+  padding:50px;
+  position:relative;
+}
+
+/* RIGHT */
+.right{
+  width:40%;
+  background:#f6ebc9;
+  position:relative;
+}
+
+.logo{
+  width:140px;
+}
+
+.content{
+  margin-top:120px;
+}
+
+h4{
+  letter-spacing:5px;
+  margin-bottom:20px;
+}
+
+h1{
+  font-size:120px;
+  font-weight:bold;
+}
+
+p{
+  width:60%;
+  line-height:1.7;
+  margin-top:20px;
+}
+
+/* line + number */
+.page-number{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-top:40px;
+}
+
+.line{
+  width:50px;
+  height:3px;
+  background:black;
+}
+
+/* pikachu image */
+.pikachu{
+  position:absolute;
+  width:600px;
+  left:-180px;
+  top:120px;
+}
+
+/* menu */
+.menu{
+  position:absolute;
+  top:40px;
+  right:40px;
+  font-size:40px;
+}
+
+/* dots */
+.dots{
+  position:absolute;
+  right:30px;
+  top:50%;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.dots span{
+  width:12px;
+  height:12px;
+  background:gold;
+  border-radius:50%;
+}
